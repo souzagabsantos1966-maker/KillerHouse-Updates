@@ -1,8 +1,7 @@
-!AVISO IMPORTANTE!
-se se jogo estiver em baixa resoluçao e voce iniciar o capitulo 1 sem ter clicado antes no X de fechar o aviso inicial corre o risco de o aviso tampar toda a tela entao antes de voce mudar a resoluçao entre no capitulo 1 e clique no X do aviso ai sim voce pode mudar a resoluçao.
+!AVISO IMPORTANTE /!IMPORTANT NOTICE!
+se o jogo estiver em baixa resolução e voce iniciar o capitulo 1 sem ter clicado antes no X de fechar o aviso inicial ele vai tampar toda a tela.
 ---------------------------
-!IMPORTANT NOTICE!
-If the game is set to a low resolution and you start Chapter 1 without first clicking the 'X' to close the initial notice, the notice might end up covering the entire screen. Therefore, before changing the resolution, enter Chapter 1 and click the 'X' on the notice; only then should you proceed to change the resolution.
+If the game is in a low resolution and you start Chapter 1 without first clicking the 'X' to close the initial notice, that notice will cover the entire screen.
 
 AGRADECIMENTO POR TER GRAVADO ATE AGORA:
 -@tomatefamoso1
